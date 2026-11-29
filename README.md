@@ -18,7 +18,7 @@ It runs `emerge` transparently and appends actionable fix suggestions when a com
 ## Installation
 
 ```bash
-git clone [https://github.com/ericy447/emerge-advisor.git](https://github.com/ericy447/emerge-advisor.git)
+git clone https://github.com/ericy447/emerge-advisor.git
 cd emerge-advisor
 sudo ./install.sh
 ```
